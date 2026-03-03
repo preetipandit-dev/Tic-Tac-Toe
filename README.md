@@ -5,7 +5,7 @@ I created this project to practice my frontend development skills and improve my
 
 🌐 Live Demo
 
-
+https://github.com/preetipandit-dev/Tic-Tac-Toe.git
 
 🚀 Features
 
